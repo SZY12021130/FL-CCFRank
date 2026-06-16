@@ -1,0 +1,4877 @@
+{
+  "NeurIPS": [
+    {
+      "year": 2024,
+      "title": "Federated Behavioural Planes: Explaining the Evolution of Client Behav",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Transformer: Multi-Party Vertical Federated Learning on Prac",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "From Isolation to Collaboration: Federated Class-Heterogeneous Learnin",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Uncertainty-Aware Personalized Federated Learning for Realistic Health",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FEDMEKI: A Benchmark for Scaling Medical Foundation Models via Federat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "SpaFL: Communication-Efficient Federated Learning With Sparse Models A",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Revisiting Ensembling in One-Shot Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Fine-Tuning Personalization in Federated Learning to Mitigate Adversar",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Fine-tuning of Large Language Models under Heterogeneous Tas",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FACT or Fiction: Can Truthful Mechanisms Eliminate Federated Free Ridi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Bridging Gaps: Federated Multi-View Clustering in Heterogeneous Hybrid",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Local Superior Soups: A Catalyst for Model Merging in Cross-Silo Feder",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Heterogeneity-Guided Client Sampling: Towards Fast and Efficient Non-I",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Free-Rider and Conflict Aware Collaboration Formation for Cross-Silo F",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Classifier Clustering and Feature Alignment for Federated Learning und",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Confusion-Resistant Federated Learning via Diffusion-Based Data Harmon",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Learning under Periodic Client Participation and Heterogeneo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "SPEAR: Exact Gradient Inversion of Batches in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Hierarchical Federated Learning with Multi-Timescale Gradient Correcti",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "DataStealing: Steal Data from Diffusion Models in Federated Learning w",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Online Prediction from Experts with Differential Privacy: Se",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Does Egalitarian Fairness Lead to Instability? The Fairness Bounds in",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Personalized Federated Learning with Mixture of Models for Adaptive Pr",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "pfl-research: simulation framework for accelerating research in Privat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Learning over Connected Modes.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Ferrari: Federated Feature Unlearning via Optimizing Feature Sensitivi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Communication-Efficient Federated Group Distributionally Robust Optimi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Convergence Analysis of Split Federated Learning on Heterogeneous Data",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedAvP: Augment Local Data via Shared Policy in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Parameter Disparities Dissection for Backdoor Defense in Heterogeneous",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "DapperFL: Domain Adaptive Federated Learning with Model Fusion Pruning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Stabilized Proximal-Point Methods for Federated Optimization.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "HYDRA-FL: Hybrid Knowledge Distillation for Robust and Accurate Federa",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "(FL)2: Overcoming Few Labels in Federated Semi-Supervised Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Resource-Aware Federated Self-Supervised Learning with Global Class Re",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "The Power of Extrapolation in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Low Precision Local Training is Enough for Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedNE: Surrogate-Assisted Federated Neighbor Embedding for Dimensional",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FOOGD: Federated Collaboration for Both Out-of-distribution Generaliza",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Swiss Army Knife for Heterogeneous Federated Learning: Flexible Coup",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedLPA: One-shot Federated Learning with Layer-Wise Posterior Aggregat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Time-FFM: Towards LM-Empowered Federated Foundation Model for Time Ser",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedGTST: Boosting Global Transferability of Federated Models via Stati",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "RFLPA: A Robust Federated Learning Framework against Poisoning Attacks",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Bayesian Approach for Personalized Federated Learning in Heterogeneo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "SCAFFLSA: Taming Heterogeneity in Federated Linear Stochastic Approxim",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Personalized Federated Learning via Feature Distribution Adaptation.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Towards Diverse Device Heterogeneous Federated Learning via Task Arith",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Learning from Vision-Language Foundation Models: Theoretical",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Thinking Forward: Memory-Efficient Federated Finetuning of Language Mo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Black-Box Adaptation for Semantic Segmentation.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Ensemble-Directed Offline Reinforcement Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "The Sample-Communication Complexity Trade-off in Federated Q-Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Private and Personalized Frequency Estimation in a Federated Setting.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A-FedPD: Aligning Dual-Drift is All Federated Primal-Dual Learning Nee",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedSSP: Federated Graph Learning with Spectral Knowledge and Personali",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FuseFL: One-Shot Federated Learning through the Lens of Causality with",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Why Go Full? Elevating Federated Learning Through Partial Network Upda",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Taming Cross-Domain Representation Variance in Federated Prototype Lea",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "pFedClub: Controllable Heterogeneous Model Aggregation for Personalize",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FLoRA: Federated Fine-Tuning Large Language Models with Heterogeneous",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Probabilistic Federated Prompt-Tuning with Non-IID and Imbalanced Data",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FIARSE: Model-Heterogeneous Federated Learning via Importance-Aware Su",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Efficient Federated Learning against Heterogeneous and Non-stationary",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Dual Defense: Enhancing Privacy and Mitigating Poisoning Attacks in Fe",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "DoFIT: Domain-aware Federated Instruction Tuning with Alleviated Catas",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Natural Policy Gradient and Actor Critic Methods for Multi-t",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Dual-Personalizing Adapter for Federated Foundation Models.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedGMark: Certifiably Robust Watermarking for Federated Graph Learning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Graph Learning for Cross-Domain Recommendation.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedLLM-Bench: Realistic Benchmarks for Federated Learning of Large Lan",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Model Heterogeneous Matryoshka Representation Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Nonconvex Federated Learning on Compact Smooth Submanifolds With Heter",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Improving Generalization in Federated Learning with Model-Data Mutual",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "One-shot Federated Learning via Synthetic Distiller-Distillate Communi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedGMKD: An Efficient Prototype Federated Learning Framework through K",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    }
+  ],
+  "ICML": [],
+  "ICLR": [],
+  "AAAI": [],
+  "IJCAI": [],
+  "CVPR": [],
+  "CCS": [],
+  "USENIX Security": [],
+  "NDSS": [],
+  "SIGKDD": [],
+  "INFOCOM": [],
+  "TPAMI": [],
+  "JMLR": [],
+  "TIFS": [
+    {
+      "year": 2025,
+      "title": "ProVFL: Property Inference Attacks Against Vertical Federated Learning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Securing Federated Learning Against Extreme Model Poisoning Attacks vi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Toward Secure Weighted Aggregation for Privacy-Preserving Federated Le",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "PDSA-FL: A Poisoning-Defense Secure Aggregation in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Federated Learning Minimal Model Replacement Attack Using Optimal Tran",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedG3FA: Three-Stage GAN-Aided Target Feature Alignment for Secure Dat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "LapGLP: Approximating Infinite-Layer Graph Convolutions With Laplacian",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Secure Embedding Aggregation for Cross-Silo Federated Representation L",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Secure and Lightweight Feature Selection for Horizontal Federated Lear",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Vulnerabilities in SVHFL: Toward Secure and Verifiable Hybrid Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FinBack: Infiltrating Backdoors into Gradient Compressors on Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "RaSA: Robust and Adaptive Secure Aggregation for Edge-Assisted Hierarc",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Evaluating Security and Robustness for Split Federated Learning Agains",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedGT: Identification of Malicious Clients in Federated Learning With",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "SGBoost+: Efficient and Privacy-Preserving Vertical Boosting Trees for",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedEditor: Efficient and Effective Federated Unlearning in Cooperative",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Efficient and Secure Multi-Qubit Broadcast-Based Quantum Federated Lea",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Maximizing Uncertainty for Federated Learning via Bayesian Optimizatio",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Enhancing Federated Learning With Differentially Private Continuous Da",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Backdoor Attack on Encryption-Protected Vertical Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Dual Dependency Disentangling for Defending Model Inversion Attacks in",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Decaf: Data Distribution Decompose Attack Against Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "UDFed: A Universal Defense Scheme for Various Poisoning Attacks on Fed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "R-SFLLM: Jamming Resilient Framework for Split Federated Learning With",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Federated One-Shot Learning With Data Privacy and Objective-Hiding.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Over-the-Air Federated Learning With Joint Privacy-Accuracy Optimizati",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Privacy for Free: Spy Attack in Vertical Federated Learning by Both Ac",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Differentially Private Vertical Federated Learning With Adaptive Const",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "MUFTI: Multi-Domain Distillation-Based Heterogeneous Federated Continu",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedAMM: Federated Learning Against Majority Malicious Clients Using Ro",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Low Complexity Byzantine-Resilient Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Solving Data Contamination in DDoS Detection: A Method Based on Hierar",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "PriRoAgg: Achieving Robust Model Aggregation With Minimum Privacy Leak",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Federated Client-Tailored Adapter for Medical Image Segmentation.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "DamPa: Dynamic Adaptive Model Poisoning Attack in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Silent Penetrator: Breaching Cross-Domain Federated Fine-Tuning via Fe",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Scope: On Detecting Constrained Backdoor Attacks in Federated Learning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Kindle Federated Generalization With Domain Specialized and Invariant",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Toward Efficient and Certified Recovery From Poisoning Attacks in Fede",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Certifying the Right to Be Forgotten: Primal-Dual Optimization for Sam",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "PFL-ALP: Personalized Federated Learning Against Backdoor Attacks via",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Optimal Client Selection of Federated Learning Based on Compressed Sen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Free Privacy Protection for Wireless Federated Learning: Enjoy It or S",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Robust Adversarial Defenses in Federated Learning: Exploring the Impac",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Privacy-Preserving Coded Schemes for Multi-Server Federated Learning W",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Privacy-Preserving Vertical Federated Learning With Tensor Decompositi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "CapsuleBD: A Backdoor Attack Method Against Federated Learning Under H",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "BlockFUL: Enabling Unlearning in Blockchained Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Privacy-Preserving Federated Unlearning With Certified Client Removal.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "PIECE: Incentivizing Personalized Privacy-Preserving for Multi-Version",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Reinforcement Learning-Based Personalized Differentially Private Feder",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedGhost: Data-Free Model Poisoning Enhancement in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Differential Privacy for Multi-Modal Federated Learning With Modality",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FeCoGraph: Label-Aware Federated Graph Contrastive Learning for Few-Sh",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedIn-NID: A Federated Learning Framework for Network Intrusion Detect",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "CELEST: Federated Learning for Globally Coordinated Threat Detection.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Poisoning Attacks to Knowledge Distillation-Based Federated Learning U",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedLG: Lightweight Generic Certificateless Authentication for Trustwor",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Trustworthy and Fair Federated Learning via Reputation-Based Consensus",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "SLAPP: Poisoning Prevention in Federated Learning and Differential Pri",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Partner in Crime: Boosting Targeted Poisoning Attacks Against Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "ROBY: A Byzantine-Robust and Privacy-Preserving Serverless Federated L",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Enforcing Differential Privacy in Federated Learning via Long-Term Con",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "PoisonPatch: Natural Adversarial Patches via Diffusion Models and Fede",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "PraVFed: Practical Heterogeneous Vertical Federated Learning via Repre",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Can We Trust the Similarity Measurement in Federated Learning?",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Defense Against Poisoning Attacks on Federated Learning With Neighborh",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Resisting Poisoning Attacks in Federated Learning via Dual-Domain Dist",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Extracting Private Training Data in Federated Learning From Clients.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Vulnerabilities of NSPFL: Privacy-Preserving Federated Learning With D",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Private Sample Alignment for Vertical Federated Learning: An Efficient",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedRDA: Hierarchical Noise Detection for Federated Finger Vein Recogni",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "A Practical Federated Learning Framework With Truthful Incentive in UA",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "VFLMonitor: Defending One-Party Hijacking Attacks in Vertical Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Enhancing Federated Learning Robustness Using Locally Benignity-Assess",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "EARVP: Efficient Aggregation for Federated Learning With Robustness, V",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Global or Local Adaptation? Client-Sampled Federated Meta-Learning for",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Comments on &quot;VCD-FL: Verifiable, Collusion-Resistant, and Dynamic",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Enhanced Model Poisoning Attack and Multi-Strategy Defense in Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedPN: Lightweight Privacy-Preserving Federated Learning With Hardness",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Breaking the Illusion: A Critical Study of Backdoor Defense in Federat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Local Differential Privacy Is Not Enough: A Sample Reconstruction Atta",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Provable Privacy Advantages of Decentralized Federated Learning via Di",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "LPP-FL: A Lightweight Privacy-Preserving Federated Learning Against By",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Lightweight and Dynamic Privacy-Preserving Federated Learning via Func",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "MoCC-BD-FID: Multi-Objective Clustering Combination-Based Backdoor Def",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Analyze and Improve Differentially Private Federated Learning: A Model",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Robust Federated Learning Client Selection With Combinatorial Class Re",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Principal Angle-Based Clustered Federated Learning With Local Differen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "RDCBA-FEL: Robust Defense Against Colluded Backdoor Attacks in Federat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "A Federated Learning-Based Lightweight Network With Zero Trust for UAV",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Fairness-Aware Client Selection and Payment Determination for Differen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedWiper: Federated Unlearning via Universal Adapter.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Fed-UGI: Federated Undersampling Learning Framework With Gini Impurity",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FLGuardian: Defending Against Model Poisoning Attacks via Fine-Grained",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Protecting Your Attention During Distributed Graph Learning: Efficient",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Garland: Graph Neural Network-Based Federated Recommendation With Mali",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "SSAA: Secure Semi-Asynchronous Aggregation for Decentralized Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Secure Rational Delegation Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Toward More Practical Label Inference Attacks Against Graph-Based Vert",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Casper: A Causality-Inspired Defense With Confounder Against Label Inf",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "DeSA: Decentralized Secure Aggregation for Federated Learning in Zero-",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Sanitizer: Blazing-Fast, Private, and Robust Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Leveraging Confidence Consistency for Poisoned Sample Detection in Ver",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FORCE: Byzantine-Resilient Decentralized Federated Learning via Game-T",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Domain Generalization via Prompt Learning and Aggregation.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Unsupervised Skeletal Action Recognition From Condensation t",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "A Differentially Private Quadrature Amplitude Modulation Mechanism for",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Frequency-Domain Signatures for Proactive Defense Against Model Poison",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Comments on &quot;APFed: Anti-Poisoning Attacks in Privacy-Preserving",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "HEFLGuard: Backdoor Detection in Homomorphic Encryption-Based Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Model Hijacking Attack in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "STELLAR: Similarity-Based Satellite Federated Learning for Malicious T",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "N Truths and a Lie: Consistency-Based Backdoor Defense for Vertical Fe",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "General Backdoor-Resilient Federated Learning via Multi-Armed Bandit-B",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Efficient Byzantine-Robust Privacy-Preserving Federated Learning via D",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Byzantine-Robust Asynchronous Federated Learning via Feature Fingerpri",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Single-Positive Multi-Label Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Safeguarding Federated Learning From Data Reconstruction Attacks via G",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Backdoor Detection in Federated Learning With Feature Map: A Multi-Tas",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Toward Robust Radio Frequency Fingerprint Identification: A Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "PDFL: A Privacy-Enhancing and Robust Poisoning Defense Federated Learn",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Perfect Privacy for Discriminator-Based Byzantine-Resilient Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FLgym: Toward Robust and Byzantine-Resilient Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FedPalm: A General Federated Learning Framework for Closed- and Open-S",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Catch Me If You Can: Retain High Stealthiness and Durability of Backdo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "chamaeleon: Backdoor Attacks Against Vertical Federated Learning for T",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "G2uardFL: Safeguarding Federated Learning Against Backdoor Attacks via",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "A Wolf in Sheep&apos;s Clothing: Unveiling a Stealthy Backdoor Attack",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Practical Framework for Privacy-Preserving and Byzantine-Robust Federa",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "EndPCA: Ensemble Defense With Provably Convergent Aggregation Against",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Building Trust Beyond Update Divergence: Dual-Refined Aggregation for",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Contrastive Diffusion Prototypes for Robust Private Learning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Heterogeneous Privacy-Preserving Federated Learning for Edge Intellige",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Model Inversion Attack Against Federated Unlearning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    }
+  ],
+  "TDSC": [
+    {
+      "year": 2024,
+      "title": "On the Security of Verifiable and Oblivious Secure Aggregation for Pri",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "SecFed: A Secure and Efficient Federated Learning Based on Multi-Key H",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Comments on &quot;VERSA: Verifiable Secure Aggregation for Cross-Devic",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Efficient and Secure Federated Learning Against Backdoor Attacks.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "BASS: A Blockchain-Based Asynchronous SignSGD Architecture for Efficie",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "TAPFed: Threshold Secure Aggregation for Privacy-Preserving Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "MODA: Model Ownership Deprivation Attack in Asynchronous Federated Lea",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Federated Learning Framework Based on Differentially Private Continu",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Privacy-Preserving and Byzantine-Robust Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Verifiable and Privacy-Preserving Federated Learning Training Framew",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Batch-Aggregate: Efficient Aggregation for Private Federated Learning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "VeriFi: Towards Verifiable Federated Unlearning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Siren$+$+: Robust Federated Learning With Proactive Alarming and Diffe",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedComm: Federated Learning as a Medium for Covert Communication.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Source Inference Attacks: Beyond Membership Inference Attacks in Feder",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedTA: Federated Worthy Task Assignment for Crowd Workers.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Sine: Similarity is Not Enough for Mitigating Local Model Poisoning At",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "An Optimized Sparse Response Mechanism for Differentially Private Fede",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Robust Asynchronous Federated Learning With Time-Weighted and Stale Mo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedDMC: Efficient and Robust Federated Learning via Detecting Maliciou",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Perfectly Accurate Membership Inference by a Dishonest Central Server",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Decentralized Multi-Client Functional Encryption for Inner Product Wit",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Studying the Robustness of Anti-Adversarial Federated Learning Models",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Towards Practical Backdoor Attacks on Federated Learning Systems.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "${\\sf FederBoost}$: Private Federated Learning for GBDT.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Optimally Mitigating Backdoor Attacks in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Covert Model Poisoning Against Federated Learning: Algorithm Design an",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Communication and Energy Efficient Wireless Federated Learning With In",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "BadCleaner: Defending Backdoor Attacks in Federated Learning via Atten",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "CMI: Client-Targeted Membership Inference in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Exploring the Practicality of Differentially Private Federated Learnin",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Malicious-Resistant Non-Interactive Verifiable Aggregation for Federat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "VeSAFL: Verifiable Secure Aggregation for Privacy-Preserving Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "OPSA: Efficient and Verifiable One-Pass Secure Aggregation With TEE fo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "SAMK: Secure Aggregation for Federated Learning Under Multiple Keys Wi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Federated Learning With Security Authentication and Traceability of Po",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedPHE: A Secure and Efficient Federated Learning via Packed Homomorph",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "SHIELD - Secure Aggregation Against Poisoning in Hierarchical Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "ESAFL: Efficient Secure Additively Homomorphic Encryption for Cross-Si",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Efficient Full-Stack Private Federated Deep Learning With Post-Quantum",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Robust and Secure Federated Learning With Verifiable Differential Priv",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "GetFed: Accurate, Differentially Private Federated Learning With GAN-B",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FairReward: Towards Fair Reward Distribution Using Equity Theory in Bl",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "RobustPFL: Robust Personalized Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "SDBA: A Stealthy and Long-Lasting Durable Backdoor Attack in Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Leakage-Resilient and Carbon-Neutral Aggregation Featuring the Federat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "CyberForce: A Federated Reinforcement Learning Framework for Malware M",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Sophon: Byzantine-Robust Federated Learning via Dual Trust Mechanism.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Fed-GAN: Federated Generative Adversarial Network With Privacy-Preserv",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Towards Fair Federated Learning via Unbiased Feature Aggregation.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "MaskCrypt: Federated Learning With Selective Homomorphic Encryption.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Privacy Risks of Federated Knowledge Graph Embedding: New Membership I",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Hybrid Makes Better: Hybrid Differential Privacy Medical Image Classif",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedPA: Generator-Based Heterogeneous Federated Prototype Adversarial L",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Graph-Relational Federated Learning: Enhanced Personalization and Robu",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Guaranteeing Data Privacy in Federated Unlearning With Dynamic User Pa",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Targeted Poisoning Attacks Against Vertical Federated Learning via Emb",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "EPFFL: Enhancing Privacy and Fairness in Federated Learning for Distri",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Poisoning as a Post-Protection: Mitigating Membership Privacy Leakage",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "TMT-FL: Enabling Trustworthy Model Training of Federated Learning With",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "CoBA: Collusive Backdoor Attacks With Optimized Trigger to Federated L",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "The Power of Bias: Optimizing Client Selection in Federated Learning W",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedTracker: Furnishing Ownership Verification and Traceability for Fed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FairGuard: A Fairness Attack and Defense Framework in Federated Learni",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FLAD: Byzantine-Robust Federated Learning Based on Gradient Feature An",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "ASDIA: An Adversarial Sample to Preserve Privacy Program in Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "RAFLS: RDP-Based Adaptive Federated Learning With Shuffle Model.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "VFGCN: A Vertical Federated Learning Framework With Privacy Preserving",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "CODP: Improving Differentially Private Federated Learning by Cascading",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedU: Federated Unlearning via User-Side Influence Approximation Forge",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FLARE: Defending Federated Learning Against Model Poisoning Attacks vi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "AMA: Adaptive Model Poisoning Attacks Towards Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "A Privacy-Preserving Incentive Scheme for UAV-Aided Federated Learning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Finding the PISTE: Towards Understanding Privacy Leaks in Vertical Fed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Mitigating Distributed DoS Attacks on Bandwidth Allocation for Federat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "A Proactive Defense Against Model Poisoning Attacks in Federated Learn",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Feature Reconstruction Attacks and Countermeasures of DNN Training in",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Cooperating or Kicking Out: Defending Against Poisoning Attacks in Fed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Location Privacy Preservation Crowdsensing With Federated Reinforcemen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "General Test-Time Backdoor Detection in Split Neural Network-Based Ver",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "ESFL: Accelerating Poisonous Model Detection in Privacy-Preserving Fed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FL-CDF: Collaborative Defense Framework for Backdoor Mitigation in Fed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Runtime Backdoor Detection for Federated Learning via Representational",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "LaVFL: Efficient Verifiable Federated Learning for Large Language Mode",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Community-Oriented Duplex Privacy Amplification and Active Poisoning R",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "PriDFL: Computation-Optimized Secure Aggregation With Byzantine-Resili",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Privacy-Aware Transaction Fraud Detection With Low Communication Costs",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Verifiable and Lightweight Multi-Round Secure Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Anonymous and Byzantine-Robust Federated Learning With Secure and Effi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Fed4Fed: A Privacy-Preserving Federated Statistical Approach for Evalu",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Blockchain-Based Secure Federated Learning With Improved Consensus Pro",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Learning in the Shuffle Model of Differential Privacy: A Com",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Enhancing Security and Privacy in Multi-Server Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "ClusterGuard: Secure Clustered Aggregation for Federated Learning With",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "SXGB: Secure and Efficient Vertical Federated XGBoost via Trusted Exec",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Robust Privacy-Preserving Federated Learning for Edge Computing With N",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Octopus: A Robust and Privacy-Preserving Scheme for Compressed Gradien",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "AdaptiveShield: Dynamic Defense Against Decentralized Federated Learni",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "A2E: Black-Box Anti-Adversarial Example Based Watermarking to Verify F",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Hidden Threats in Federated Unlearning: Camouflaged Poisoning Attacks",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Sleight: Hidden Data Privacy Breaches in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Two-Dimensional Privacy-Preserving Federated Learning Scheme Against P",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Model Stability Defense Against Model Poisoning in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Fed-EHP: Efficient and Heterogeneous Privacy-Preserving Personalized F",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Device Differentiated Protection Using Federated Learning in Heterogen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "LGP: Layerwise Gradient Purify for Robust Federated Learning Against P",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "DMPA: Durable Model Poisoning Attack Against Fairness and Robustness i",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FedWM: Data-Free Watermarking for Model Ownership Protection in Federa",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Fine-Grained Poisoning Framework Against Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "PVF-FD: Free-Rider Detection in Privacy-Preserving Vertical Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "EA${2}$2-FL: An Efficient and Authentication-Aware Privacy-Preserving",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FreeFL: Privacy-Preserving Cross-Silo Federated Learning Without Third",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Moderation is the Best Policy: Dynamic Defense Against Gradient-Based",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "F2GP: Privacy-Preserving Federated &amp; Fast Gaussian Process Models",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Hijack Vertical Federated Learning Models as One Party.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Efficient Adaptive Asynchronous Federated Learning Based on Differenti",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "How to Defend Against Large-Scale Model Poisoning Attacks in Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Model Backdoor Attack on Federated Learning Based on Parameter Analysi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "BFCrowd: Federated Crowdsourcing With Privacy-Aware and Fine-Grained T",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Privacy-Preserving Federated Learning Scheme With Mitigating Model Poi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Verifiable Private Federated Learning Achieving Low-Communication With",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Decentralized Federated Distillation With Protected Pruned Models in F",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "CPFL: Lightweight Communication-Efficient and Privacy-Preserving Feder",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Guard Against Infringement: An Anti-Distillation Federated Learning Wa",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "PriFFT: Privacy-Preserving Federated Fine-Tuning of Large Language Mod",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Optimal Online Control Strategy for Differentially Private Federated L",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Publicly Auditable Federated Learning With Privacy and Byzantine Robus",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Toward Model-Contrastive Federated Learning With Lightweight Privacy P",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "BPFLH: Byzantine-Robust Privacy-Preserving Federated Learning for Hete",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated TrustChain: Blockchain-Enhanced LLM Training and Unlearning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    }
+  ],
+  "TKDE": [
+    {
+      "year": 2024,
+      "title": "Differentially Private Federated Learning on Non-iid Data: Convergence",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedEDB: Building a Federated and Encrypted Data Store via Consortium B",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "On Data Distribution Leakage in Cross-Silo Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedEAN: Entity-Aware Adversarial Negative Sampling for Federated Knowl",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Continual Learning via Knowledge Fusion: A Survey.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "AiFed: An Adaptive and Integrated Mechanism for Asynchronous Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "BM-FL: A Balanced Weight Strategy for Multi-Stage Federated Learning A",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Survey for Federated Learning Evaluations: Goals and Measures.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "PrivFusion: Privacy-Preserving Model Fusion via Decentralized Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "ProjPert: Projection-Based Perturbation for Label Protection in Split",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "RFDG: Reinforcement Federated Domain Generalization.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "MAP: Model Aggregation and Personalization in Federated Learning With",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedCORE: Federated Learning for Cross-Organization Recommendation Ecos",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "An Experimental Study on Federated Equi-Joins.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Vertical Federated Learning: Concepts, Advances, and Challenges.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FlGan: GAN-Based Unbiased Federated Learning Under Non-IID Settings.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Task Assignment With Efficient Federated Preference Learning in Spatia",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FRAMU: Attention-Based Machine Unlearning Using Federated Reinforcemen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Learning With Heterogeneous Client Expectations: A Game Theo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Efficient and Private Federated Trajectory Matching.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Distributed Rumor Source Detection via Boosted Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Is Sharing Neighbor Generator in Federated Graph Learning Safe?",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Adaptive Clustering Based Personalized Federated Learning Framework fo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "BADFL: Backdoor Attack Defense in Federated Learning From Local Model",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Prototype Similarity Distillation for Communication-Efficient Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Comprehensive Privacy Analysis on Federated Recommender System Against",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Cafe: Improved Federated Data Imputation by Leveraging Missing Data He",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Spatio-Temporal Prediction on Streaming Data: A Unified Federated Cont",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "${\\sf CHASe}$CHASe: Client Heterogeneity-Aware Data Selection for Effe",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "HidAttack: An Effective and Undetectable Model Poisoning Attack to Fed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Analyzing and Enhancing LDP Perturbation Mechanisms in Federated Learn",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Ten Challenging Problems in Federated Foundation Models.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Robust and Communication-Efficient Federated Domain Adaptation via Ran",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "CGoFed: Constrained Gradient Optimization Strategy for Federated Class",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "GCPA: GAN-Based Collusive Poisoning Attack in Federated Recommender Sy",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Vertical Federated Density Peaks Clustering Under Nonlinear Mapping.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Enhancing Security and Privacy in Federated Learning Using Low-Dimensi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedDict: Towards Practical Federated Dictionary-Based Time Series Clas",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Federated Graph Neural Networks With Equivalent Hypergraph Constructio",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Zkfhed: A Verifiable and Scalable Blockchain-Enhanced Federated Learni",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Personalized Recommendation Models in Federated Settings: A Survey.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "pFedMoE: Data-Level Personalization With Mixture of Experts in Model-H",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Multi-Party Federated Urban Flow Mining and Analysis Based on Lazy Agg",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "LightTR+: A Lightweight Incremental Framework for Federated Trajectory",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Toward Federated Learning of Deep Graph Neural Networks.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Bridging Cross-Domain Time Series: Efficient Federated Anomaly Detecti",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "ProitMTA: A Multi-Target Model Poisoning Attack Framework for Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Knowledge-Centric Split Federated Learning With Partial Client Partici",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    }
+  ],
+  "TMC": [
+    {
+      "year": 2024,
+      "title": "Decentralized Federated Learning With Intermediate Results in Mobile E",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedASA: A Personalized Federated Learning With Adaptive Model Aggregat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Deep Reinforcement Learning for Prediction-Based Network Sli",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Decentralized Navigation With Heterogeneous Federated Reinforcement Le",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Learning With Dynamic Epoch Adjustment and Collaborative Tra",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Cross-FCL: Toward a Cross-Edge Federated Continual Learning Framework",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Age-Aware Data Selection and Aggregator Placement for Timely Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Joint Computation Offloading and Resource Allocation in Multi-Edge Sma",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Towards Hierarchical Clustered Federated Learning With Model Stability",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "PromptFL: Let Federated Participants Cooperatively Learn Prompts Inste",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Adaptive Training and Aggregation for Federated Learning in Multi-Tier",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FLSys: Toward an Open Ecosystem for Federated Learning Mobile Apps.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Computation and Communication Efficient Federated Learning With Adapti",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Democratizing Federated WiFi-Based Human Activity Recognition Using Hy",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "REWAFL: Residual Energy and Wireless Aware Participant Selection for E",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Representative Kernels-Based CNN for Faster Transmission in Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Filling the Missing: Exploring Generative AI for Enhanced Federated Le",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Like Attracts Like: Personalized Federated Learning in Decentralized E",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Efficient Federated Learning With Enhanced Privacy via Lottery Ticket",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Energy Optimization for Federated Learning on Consumer Mobile Devices",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "PrVFL: Pruning-Aware Verifiable Federated Learning for Heterogeneous E",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedLC: Accelerating Asynchronous Federated Learning in Edge Computing.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Peaches: Personalized Federated Learning With Neural Architecture Sear",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Equalized Aggregation for Heterogeneous Federated Mobile Edge Learning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedPE: Adaptive Model Pruning-Expanding for Federated Learning on Mobi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Broadband Digital Over-the-Air Computation for Wireless Federated Edge",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Scalable and Low-Latency Federated Learning With Cooperative Mobile Ed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Modeling Spatio-Temporal Mobility Across Data Silos via Personalized F",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "On Forecasting-Oriented Time Series Transmission: A Federated Semantic",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Accelerating Federated Learning via Parameter Selection and Pre-Synchr",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Federated Digital Twin Framework for UAVs-Based Mobile Scenarios.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Mobile Blockchain-Enabled Secure and Efficient Information Management",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Digital Twin-Assisted Federated Learning Service Provisioning Over Mob",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Hybrid Secure Resource Allocation and Trajectory Optimization Approa",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Fed-PEMC: A Privacy-Enhanced Federated Deep Learning Algorithm for Con",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Enhancing Reliability in Federated mmWave Networks: A Practical and Sc",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Decentralized Federated Learning for Epileptic Seizures Detection in L",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Location Leakage in Federated Signal Maps.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Energy Efficient and Differentially Private Federated Learning via a P",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Enhancing Decentralized and Personalized Federated Learning With Topol",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "The Data Value Based Asynchronous Federated Learning for UAV Swarm Und",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Age of Information Based Client Selection for Wireless Federated Learn",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedDD: Toward Communication-Efficient Federated Learning With Differen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Explore and Cure: Unveiling Sample Effectiveness With Context-Aware Fe",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "REC-Fed: A Robust and Efficient Clustered Federated System for Dynamic",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Split Learning With Joint Personalization-Generalization for",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Federated Deep Reinforcement Learning-Based Trust Model in Underwate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Does Differential Privacy Really Protect Federated Learning From Gradi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Learning With Sparsified Model Perturbation: Improving Accur",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Tackling Multiplayer Interaction for Federated Generative Adversarial",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "AutoFL: A Bayesian Game Approach for Autonomous Client Participation i",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Hierarchical Incentive Mechanism for Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "IMFL-AIGC: Incentive Mechanism Design for Federated Learning Empowered",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Novel Federated Learning-Based Smart Power and 3D Trajectory Control",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedAWR: An Interactive Federated Active Learning Framework for Air Wri",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Embracing Federated Learning: Enabling Weak Client Participation via P",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Towards Adaptive Privacy Protection for Interpretable Federated Learni",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Exploiting Complex Network-Based Clustering for Personalization-Enhanc",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Efficient and Privacy-Preserving Feature Importance-Based Vertical Fed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedCiR: Client-Invariant Representation Learning for Federated Non-IID",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Cooperative Analysis to Incentivize Communication-Efficient Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Feature Matching Data Synthesis for Non-IID Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Joint Client-and-Sample Selection for Federated Learning via Bi-Level",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Optimal Mechanism Design for Heterogeneous Client Sampling in Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "DraftFed: A Draft-Based Personalized Federated Learning Approach for H",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Decentralized Federated Learning With Adaptive Configuration for Heter",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Finch: Enhancing Federated Learning With Hierarchical Neural Architect",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "DYNAMITE: Dynamic Interplay of Mini-Batch Size and Aggregation Frequen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "SlaugFL: Efficient Edge Federated Learning With Selective GAN-Based Da",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Risk-Aware Reinforcement Learning-Based Federated Learning for IoV Sys",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Risk-Aware Federated Reinforcement Learning-Based Secure IoV Communica",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Class-Incremental Learning With Dynamic Feature Extractor Fu",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "SVFL: Efficient Secure Aggregation and Verification for Cross-Silo Fed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Adaptive Heterogeneous Client Sampling for Federated Learning Over Wir",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FedUC: A Unified Clustering Approach for Hierarchical Federated Learni",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Anchor Model-Based Hybrid Hierarchical Federated Learning With Overlap",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Game Analysis and Incentive Mechanism Design for Differentially Privat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "SAFARI: Sparsity-Enabled Federated Learning With Limited and Unreliabl",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FLrce: Resource-Efficient Federated Learning With Early-Stopping Strat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Contextual Client Selection for Efficient Federated Learning Over Edge",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Differentiated Federated Reinforcement Learning Based Traffic Offloadi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "FLASH-and-Prune: Federated Learning for Automated Selection of High-Ba",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "RingSFL: An Adaptive Split Federated Learning Towards Taming Client He",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Distributionally Robust Federated Learning for Network Traffic Classif",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated HD Map Updating Through Overlapping Coalition Formation Game",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "The Analysis and Optimization of Volatile Clients in Over-the-Air Fede",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "F2UL: Fairness-Aware Federated Unlearning for Data Trading.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "MimiC: Combating Client Dropouts in Federated Learning by Mimicking Ce",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Accelerating Convergence of Federated Learning in MEC With Dynamic Com",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Staleness-Controlled Asynchronous Federated Learning: Accuracy and Eff",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Blockchain-Empowered Incentive Mechanism for Cross-Silo Federated Le",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Federated Learning-Assisted Task Offloading Based on Feature Matching",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Private Over-the-Air Federated Learning at Band-Limited Edge.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Adaptive Period Control for Communication Efficient and Fast Convergen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Two-Layer Optimization With Utility Game and Resource Control for Fede",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "A Federated Online Restless Bandit Framework for Cooperative Resource",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "ARFL: Adaptive and Robust Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "P2CEFL: Privacy-Preserving and Communication Efficient Federated Learn",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Learn to Collaborate in MEC: An Adaptive Decentralized Federated Learn",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "Flexible Training and Uploading Strategy for Asynchronous Federated Le",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Indirect-Communication Federated Learning via Mobile Transporters.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedLFP: Communication-Efficient Personalized Federated Learning on Non",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Joint Class-Balanced Client Selection and Bandwidth Allocation for Cos",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Knowledge-Aware Parameter Coaching for Communication-Efficient Persona",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Personalized Federated Learning With State-Adaptive IoT Device Schedul",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Dynamic Distributed Model Compression for Efficient Decentralized Fede",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Overcoming Catastrophic Forgetting in Federated Continual Graph Learni",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedEx: Expediting Federated Learning Over Heterogeneous Mobile Devices",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Communication-Efficient Multi-Server Federated Learning via Over-the-A",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "UniTrans: A Unified Vertical Federated Knowledge Transfer Framework fo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Joint Mobile Energy Replenishment and Data Gathering in Wireless Senso",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Joint Partitioning, Allocation, and Transmission Optimization for Fede",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Federated Meta-Learning Based Computation Offloading Approach With Ene",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "ClassTer: Mobile Shift-Robust Personalized Federated Learning via Clas",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Enhancing Semi-Supervised Federated Learning With Progressive Training",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "From Non-IID to IID: Mobility-Aware Hierarchical Federated Learning Wi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "ASMAFL: Adaptive Staleness-Aware Momentum Asynchronous Federated Learn",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Trust Online Over-the-Air Computation for Wireless Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Joint Scheduling, Computing, and Load Balancing for Time Sensitive Tra",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Efficient Privacy-Preserving Federated Learning via Homomorphic Encryp",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Accelerating Federated Codistillation via Adaptive Computation Amount",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Heterogeneity-Aware Cooperative Federated Edge Learning With Adaptive",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Model Decomposition and Reassembly for Purified Knowledge Transfer in",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Privacy-Preserving Federated Neural Architecture Search With Enhanced",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Cost-Efficient and Secure Federated Learning for Edge Computing.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "MIDDLE: A Mobility-Driven Device-Edge-Cloud Federated Learning Framewo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Sparse-FCL: Sparse Federated Continual Learning for Evolving Mobile Ed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "DynamicNet: Efficient Federated Learning for Mobile Edge Computing Wit",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Tensor Dynamic Fusion-Based Modality-Imbalanced Multimodal Federated L",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Mitigating Distributed DoS Attacks on Bandwidth Allocation for Federat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Content-Aware Caching at the Mobile Edge Network Using Federated Learn",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Federated Learning Assisted Intelligent IoV Mobile Edge Computing.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Individualized Data Generation in Personalized Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "CrossTrace: Privacy-Aware Cross-System Trajectory Recovery via Hybrid",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "A Verifiable Privacy-Preserving Federated Learning Framework Against C",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "MC-2PF: A Multi-Edge Cooperative Universal Framework for Load Predicti",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Utility-Enhanced Personalized Privacy Preservation in Hierarchical Fed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Debiased Device Sampling for Federated Edge Learning in Wireless Netwo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Multi-Agent Collaboration for Vehicular Task Offloading Using Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Federated Digital Twin Construction via Distributed Sensing: A Game-Th",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "LiteChain: A Lightweight Blockchain for Verifiable and Scalable Federa",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "SnapCFL: A Pre-Clustering-Based Clustered Federated Learning Framework",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Incentive Mechanism Design for Federated Learning With Dynamic Network",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Incentivized Federated Learning and Unlearning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "MADRL-Based Model Partitioning, Aggregation Control, and Resource Allo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Robust Intrusion Detection System for Vehicular Networks: A Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Noise-Robust Federated Learning With Model Heterogeneous Clients.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Multi-Dimensional Training Optimization for Efficient Federated Synerg",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Federated Domain-Independent Prototype Learning With Alignments of Rep",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Reads: A Personalized Federated Learning Framework With Fine-Grained L",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "PipeSFL: A Fine-Grained Parallelization Framework for Split Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedMTPP: Federated Multivariate Temporal Point Processes for Distribut",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Multi-Modal Federated Learning Based Resources Convergence for Satelli",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "HT-FL: Hybrid Training Federated Learning for Heterogeneous Edge-Based",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "MASA: Multimodal Federated Learning Through Modality-Aware and Secure",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Mitigating Update Conflict in Non-IID Federated Learning via Orthogona",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "LCEFL: A Lightweight Contribution Evaluation Approach for Federated Le",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Dual Class-Aware Contrastive Federated Semi-Supervised Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Sparsified Random Partial Model Update for Personalized Federated Lear",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Faster Convergence on Heterogeneous Federated Edge Learning: An Adapti",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "PriFairFed: A Local Differentially Private Federated Learning Algorith",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Device Selection and Resource Allocation With Semi-Supervised Method f",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Accurate Prediction of Multi-Dimensional Required Resources in 5G via",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Fed$n$nP: Federated Unlearning With Multiple Client Set Partitions.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "NeFL: Nested Model Scaling for Federated Learning With System Heteroge",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Compressed Private Aggregation for Scalable and Robust Federated Learn",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedDSV: Shapley Value-Based Contribution Estimation in Federated Learn",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Incentive Mechanism Design for Cross-Device Federated Learning: A Rein",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedHMIR: Unified Framework for Federated Human-Machine Synergy in Pers",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Reinforcement Learning-Based Dual-Identity Double Auction in Personali",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedSTDN: A Federated Learning-Enabled Spatial-Temporal Prediction Mode",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Dynamic AP Clustering and Power Allocation for CF-mMIMO-Enabled Federa",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Sequential Privacy Budget Recycling for Federated Vector Mean Estimati",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedCRAC: Improving Federated Classification Performance on Long-Tailed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Exploring the Robustness: Hierarchical Federated Learning Framework fo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Biasing Federated Learning With a New Adversarial Graph Attention Netw",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedSN: A Federated Learning Framework Over Heterogeneous LEO Satellite",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Hierarchical Split Federated Learning: Convergence Analysis and System",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "An Efficient On-Device Federated Learning System Through the Interplay",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedGraft: Memory-Aware Heterogeneous Federated Learning via Model Graf",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Adaptive Parameter-Efficient Federated Fine-Tuning on Heterogeneous De",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Trusted Clustering Based Federated Learning in Edge Networks.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "TraCemop: Toward Federated Learning With Traceable Contribution Evalua",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Efficient Coordination of Federated Learning and Inference Offloading",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Federated Deep Reinforcement Learning for ENDC Optimization.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Tackling Resource Allocation for Decentralized Federated Learning: A G",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "A Parameter-Efficient Federated Framework for Streaming Time Series An",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Towards Understanding the Impact of Participant and its Wearable Devic",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Fed-NL: A Federated Learning Approach to Suppress Noise in Participant",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Optimizing Federated Semantic Learning in Distributed AIGC-Enabled Hum",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "A Two-Timescale Approach for Wireless Federated Learning With Paramete",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Bilateral Pricing for Dynamic Association in Federated Edge Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Feature-Based Machine Unlearning for Vertical Federated Learning in Io",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Multi-Task Model Personalization for Federated Supervised SVM in Heter",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "AIGC-Assisted Federated Learning for Vehicular Edge Intelligence: Vehi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Hierarchical and Heterogeneous Federated Learning via a Learning-on-Mo",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Build Yourself Before Collaboration: Vertical Federated Learning With",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "How to Collaborate: Towards Maximizing the Generalization Performance",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Game-Theoretic Incentive Mechanism for Blockchain-Based Federated Lear",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "A Pricing Game for Federated Learning Supporting Lightweight Local Mod",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Decentralized Federated Learning Over Time-Varying and Heterogeneous M",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Decentralized Clustered Federated Learning Framework in Mobile Edge Co",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Reliable Federated Multi-View Learning for Heterogeneous Information F",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "MobiFormer: Split-Federated Transfer Learning for Drone RAN Slicing Wi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Lightweight Federated Learning in Mobile Edge Computing With Statistic",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Group-Based Federated Learning With Cost-Efficient Sampling Mechanism",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Energy-Efficient Adaptive Batching for Federated Learning via Gradient",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Mobility-Aware Multi-Task Decentralized Federated Learning for Vehicul",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Knowledge Distillation Using Hierarchical Reinforcement Lear",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Continual Learning With Bounded Forgetting via Diffusion-Bas",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "PPBR: Privacy-Preserving and Byzantine-Robust Edge-Assisted Hierarchic",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated MADDPG-Based Collaborative Scheduling Strategy in Vehicular",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Mobility-Aware Federated Learning: Optimizing Performance With Interpr",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "A Radical Heavy-Ball Method for Gradient Acceleration in Communication",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Enhancing Federated Learning in Edge Computing With Secure Aggregation",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "MPdetector: A Multi-Party Collaborative Federated Transfer Learning Ap",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "AdaCLP: Efficient Federated Learning for Asynchronous Mobile Devices W",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Linear Bandit Learning via UAV Aided Over-the-Air Computatio",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Pareto Actor-Critic for Communication and Computation Co-Optimization",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Efficient Mobile-Cloud Collaborative Aggregation for Federated Learnin",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Learning-Based Distributed Data Completion in Sparse Mobile",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Mobility Resilient Vehicular Federated Learning: Enhancing Training Ef",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Training With Integer-Only Arithmetic: Energy-Efficient Federated Lear",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "An Incentive Assignment Scheme of UAV Clients for Federated Intelligen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Prompt-Based Decision Transformer for Resource Allocation of",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FedDM: Federated Learning Incorporating Dissimilarity Measure for Mobi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Deep Reinforcement Learning for Delay and Energy Consumption",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Testbed-Validated Optimized Federated Remote Inspection for App Vendin",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Soft-Label Caching and Sharpening for Communication-Efficient Federate",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FedMeld: A Model-Dispersal Federated Learning Framework for Space-Grou",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "SPFERE: Toward Practical Semi-Synchronous On-Device Federated Edge Lea",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FedGSE: Gradient-Based Submodel Extraction for Resource-Constrained Fe",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Completion Time Minimization for UAV-Assisted Semi-Decentralized Hybri",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Toward Efficient and Scalable Asynchronous Federated Learning via Stra",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "SeFUL: A Selective Federated Unlearning Framework for Client Data Hete",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Lightweight Adaptive Quantization Algorithms for Federated Learning Wi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "SeqFedEDT: Accelerating Sequential Federated Learning on non-IID Data",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Automated Federated Pipeline for Parameter-Efficient Fine-Tuning of La",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "SAPE: A Scalable Aggregation With Parallel Encoder for Federated Learn",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Performance Enhancement on Sparse Federated Learning Supported by RIS-",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "COOL: A Cloud-Fog Federated Learning System With Multimodal Isolated C",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Trust Management Based on Attention-Weighted Federated Deep Reinforcem",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Personalized Federated Learning via Gradient-Fusion and Gradient-Decou",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Lightweight Federated Learning Over Wireless Edge Networks.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Representation Optimal Matching for Federated Learning With Noisy Labe",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Distributionally Robust Optimization With Non-Convex Objecti",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "GeFL: Model-Agnostic Federated Learning With Generative Models.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Efficient and Resilient Packet Recovery for Federated Learning via App",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Seizing Critical Learning Period in UAV-Assisted Hierarchical Personal",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "MAIR: Model Agnostic Instance Reweighing for Heterogeneous Federated L",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FedBRB: A Solution to the Small-to-Large Scenario in Device-Heterogene",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FedQuad: Adaptive Layer-Wise LoRA Deployment and Activation Quantizati",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Towards Heterogeneity-Aware and Energy-Efficient Topology Optimization",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Energy-Efficient and Real-Time Sensing for Federated Continual Learnin",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Split Learning With Improved Communication and Storage Effic",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Energy and Memory-Efficient Federated Learning With Ordered Layer Free",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "A Novel Secure Split Federated Semantic Learning Framework and its Opt",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Navigating Federated Semi-Supervised Learning in Dual Data Heterogenei",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Privacy-Preserving Rnyi Layer-Wise Budget Allocation Against Gradient",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Adaptive Clustering-Enabled Large-Scale Decentralized Federated Learni",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "EDT-SaFL: Semi-Asynchronous Federated Learning for Edge Digital Twin i",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Learning to Incentivize: Convergence-Guaranteed Federated Learning via",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Robust Federated Learning in Unreliable Wireless Networks: A Client Se",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Cer-FeaUn: Certified Feature Unlearning in Vertical Federated Learning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "An Incentive Mechanism for Federated Learning With Time-Varying Client",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Toward Communication-Efficient Decentralized Federated Graph Learning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Multimodal Online Federated Learning With Modality Missing in Internet",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Inverse Feature Consistency Federated Unlearning for Vision-Language M",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Towards Accurate Training Time Estimation for On-Device Heterogeneous",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Denoising and Adaptive Online Vertical Federated Learning for Sequenti",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "AIGC-Enhanced Federated Learning: Addressing Data Scarcity in Preferen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Gproxy: Communication-Efficient Federated Graph Learning With Efficien",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Optimizing Communication and Device Clustering for Clustered Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Toward Seamless Hierarchical Federated Learning Under Intermittent Cli",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Tackling Spatial-Temporal Heterogeneous Federated Learning With Orthog",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "A Federated Recommendation System Framework Based on Variational Autoe",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Adaptive Decentralized Federated Learning in Energy and Latency Constr",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FedeCouple: Fine-Grained Balancing of Global-Generalization and Local-",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Towards Generalization Fairness in Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "PRFL: Personalized and Robust Federated Learning for Non-IID Data With",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "AFedLF: Adaptive Layer Freezing of Foundation Models in Heterogeneous",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Mitigating Catastrophic Forgetting in Personalized Federated Learning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Synesthesia of Machines (SoM)-Aided Online FDD Precoding via Heterogen",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "HierTFL: Hierarchical Scheduling for Industrial TSN-Enhanced Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Data Divergence-Aware Client Selection via Knowledge Graph for Federat",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Fed-RAA: Resource-Adaptive Asynchronous Federated Edge Learning With T",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "FLAGuard: Efficient Verifiable Federated LoRA of Large Language Models",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Model-Heterogeneous Federated Learning With Bidirectional Knowledge Di",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Chain Context Optimization for Long-Tailed Multi-Label Image",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Scheduling and Fusion for Multimodal Federated Learning in Energy-Cons",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "KAFL-HD: Knowledge Alignment in Asynchronous Federated Learning With H",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Federated Learning on Heterogeneous and Long-Tailed Data via Disentang",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2026,
+      "title": "Heterogeneity-Aware Federated Meta Learning for Personalized Edge Devi",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    }
+  ],
+  "TON": [],
+  "JSAC": [],
+  "ESORICS": [],
+  "ICDM": [],
+  "ECML-PKDD": [],
+  "SoCC": [],
+  "SRDS": [
+    {
+      "year": 2024,
+      "title": "Fantastyc: Blockchain-Based Federated Learning Made Secure and Practic",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "On Quantifying the Gradient Inversion Risk of Data Reuse in Federated",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "RADAR: Model Quality Assessment for Reputation-aware Collaborative Fed",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2024,
+      "title": "TabVFL: Improving Latent Representation in Vertical Federated Learning",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "LEA: Label Enumeration Attack in Vertical Federated Learning.",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Privacy-Preserving Blockchain-Enabled Vertical Federated Learning with",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Federated Learning at the Edge for Wind Turbine Predictive Maintenance",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "Backdoor Defense in Federated Learning Via Multi-Perspective Resilient",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    },
+    {
+      "year": 2025,
+      "title": "FedMI: Reliable and Privacy-Aware Vertical Federated Learning for Anom",
+      "authors": "",
+      "abstract": "",
+      "keywords": []
+    }
+  ],
+  "DSN": [],
+  "ICDCS": [],
+  "TNNLS": [],
+  "Cybernetics": [],
+  "PR": [],
+  "Information Sciences": [],
+  "TCC": [],
+  "TOPS": []
+}

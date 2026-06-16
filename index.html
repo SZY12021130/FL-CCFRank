@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FL · CCF 联邦学习期刊会议导航</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+:root {
+  --bg-primary: #0b1120;
+  --bg-secondary: #151e32;
+  --bg-card: #1e293b;
+  --bg-hover: #27354f;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --accent-blue: #3b82f6;
+  --accent-green: #10b981;
+  --accent-orange: #f59e0b;
+  --accent-red: #ef4444;
+  --accent-purple: #8b5cf6;
+  --accent-cyan: #06b6d4;
+  --accent-pink: #ec4899;
+  --border-color: #334155;
+  --shadow: 0 10px 25px -5px rgba(0,0,0,0.4);
+  --radius: 14px;
+  --radius-sm: 10px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+.container { max-width:1420px; margin:0 auto; padding:24px; }
+
+.header {
+  text-align:center; padding:44px 24px 32px;
+  background: linear-gradient(135deg, rgba(30,41,59,0.8), rgba(15,23,42,0.9));
+  border-radius: var(--radius); margin-bottom:28px;
+  border: 1px solid var(--border-color);
+  position: relative; overflow: hidden;
+}
+.header::before {
+  content: ''; position: absolute; top:0; left:0; right:0; height:3px;
+  background: linear-gradient(90deg, var(--accent-blue), var(--accent-purple), var(--accent-orange));
+}
+.header h1 { font-size:2.4rem; font-weight:800; margin-bottom:10px; letter-spacing:-0.5px; }
+.header h1 .fl-icon { color: var(--accent-blue); }
+.header h1 .ccf-icon { color: var(--accent-orange); }
+.header p { font-size:1rem; color:var(--text-secondary); max-width:760px; margin:0 auto; }
+.stats-bar { display:flex; justify-content:center; gap:36px; margin-top:24px; flex-wrap:wrap; }
+.stat-item { display:flex; align-items:center; gap:10px; font-size:0.95rem; color:var(--text-secondary); background:rgba(255,255,255,0.03); padding:10px 18px; border-radius:var(--radius-sm); border:1px solid var(--border-color); }
+.stat-item .stat-num { font-size:1.5rem; font-weight:800; color:var(--accent-blue); }
+.stat-item.stat-a .stat-num { color:var(--accent-red); }
+.stat-item.stat-b .stat-num { color:var(--accent-orange); }
+.stat-item.stat-c .stat-num { color:var(--accent-green); }
+
+.control-panel { display:flex; gap:12px; margin-bottom:20px; flex-wrap:wrap; align-items:center; }
+.nav-tabs { display:flex; gap:8px; flex-wrap:wrap; }
+.nav-tab {
+  padding:9px 18px; background:var(--bg-secondary); border:1px solid var(--border-color);
+  border-radius:var(--radius-sm); color:var(--text-secondary); cursor:pointer;
+  transition:all 0.2s; font-size:0.88rem; font-weight:600;
+}
+.nav-tab:hover { background:var(--bg-card); color:var(--text-primary); }
+.nav-tab.active { background:var(--accent-blue); color:white; border-color:var(--accent-blue); }
+
+.filter-bar { display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin-bottom:20px; }
+.filter-group { display:flex; align-items:center; gap:8px; }
+.filter-group label { font-size:0.85rem; color:var(--text-secondary); font-weight:600; }
+.filter-select, .filter-input {
+  padding:9px 14px; background:var(--bg-secondary); border:1px solid var(--border-color);
+  border-radius:var(--radius-sm); color:var(--text-primary); font-size:0.88rem; outline:none;
+  transition:border-color 0.2s, box-shadow 0.2s;
+}
+.filter-select:focus, .filter-input:focus { border-color:var(--accent-blue); box-shadow:0 0 0 3px rgba(59,130,246,0.15); }
+.filter-input { width:260px; }
+
+.main-layout { display:grid; grid-template-columns:1fr 400px; gap:28px; align-items:start; }
+@media (max-width:1140px) { .main-layout { grid-template-columns:1fr; } .chart-panel { order:-1; } }
+
+.venue-list { display:flex; flex-direction:column; gap:14px; }
+.venue-card {
+  background:var(--bg-secondary); border:1px solid var(--border-color);
+  border-radius:var(--radius); overflow:hidden; transition:all 0.25s;
+  animation: fadeIn 0.35s ease;
+}
+.venue-card:hover { border-color:var(--accent-blue); box-shadow:var(--shadow); }
+.venue-header {
+  display:flex; align-items:center; padding:18px 22px; cursor:pointer; gap:14px;
+  transition:background 0.2s; user-select:none;
+}
+.venue-header:hover { background:var(--bg-card); }
+
+.ccf-badge {
+  display:inline-flex; align-items:center; justify-content:center;
+  width:40px; height:40px; border-radius:10px; font-weight:800; font-size:1.05rem;
+  color:white; flex-shrink:0; box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+.ccf-a { background:linear-gradient(135deg, #ef4444, #f87171); }
+.ccf-b { background:linear-gradient(135deg, #f59e0b, #fbbf24); }
+.ccf-c { background:linear-gradient(135deg, #10b981, #34d399); }
+
+.type-badge {
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:4px 12px; border-radius:20px; font-size:0.75rem; font-weight:700; flex-shrink:0;
+}
+.type-journal { background:rgba(139,92,246,0.15); color:var(--accent-purple); border:1px solid rgba(139,92,246,0.25); }
+.type-conference { background:rgba(6,182,212,0.15); color:var(--accent-cyan); border:1px solid rgba(6,182,212,0.25); }
+
+.venue-info { flex:1; min-width:0; }
+.venue-name { font-size:1.1rem; font-weight:700; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.venue-fullname { font-size:0.82rem; color:var(--text-muted); margin-top:3px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.venue-domain { font-size:0.78rem; color:var(--text-secondary); margin-top:3px; }
+.paper-count { font-size:0.95rem; color:var(--accent-blue); font-weight:700; flex-shrink:0; background:rgba(59,130,246,0.1); padding:6px 14px; border-radius:20px; }
+.expand-icon { color:var(--text-muted); font-size:1.3rem; transition:transform 0.3s; flex-shrink:0; width:28px; height:28px; display:flex; align-items:center; justify-content:center; border-radius:50%; background:rgba(255,255,255,0.05); }
+.venue-card.expanded .expand-icon { transform:rotate(180deg); }
+
+.paper-list { max-height:0; overflow:hidden; transition:max-height 0.5s cubic-bezier(0.4,0,0.2,1); background:var(--bg-primary); }
+.venue-card.expanded .paper-list { max-height:12000px; overflow-y:auto; }
+.paper-list-inner { padding:14px 22px 18px; }
+
+.paper-toolbar {
+  display:flex; gap:10px; padding:12px 16px; margin-bottom:10px;
+  background:var(--bg-card); border-radius:var(--radius-sm); align-items:center; flex-wrap:wrap;
+  border:1px solid var(--border-color);
+}
+.paper-toolbar label { font-size:0.8rem; color:var(--text-muted); font-weight:600; white-space:nowrap; }
+.paper-search-input {
+  flex:1; min-width:140px; padding:7px 12px; background:var(--bg-secondary); border:1px solid var(--border-color);
+  border-radius:8px; color:var(--text-primary); font-size:0.85rem; outline:none; transition:border-color 0.2s;
+}
+.paper-search-input:focus { border-color:var(--accent-cyan); }
+.paper-search-input::placeholder { color:var(--text-muted); }
+.paper-sort-select {
+  padding:7px 12px; background:var(--bg-secondary); border:1px solid var(--border-color);
+  border-radius:8px; color:var(--text-primary); font-size:0.85rem; outline:none; cursor:pointer;
+  min-width:130px;
+}
+.paper-count-info { font-size:0.78rem; color:var(--text-muted); margin-left:auto; white-space:nowrap; font-weight:500; }
+
+.paper-item {
+  padding:14px 18px; margin-bottom:10px; background:var(--bg-secondary);
+  border-radius:var(--radius-sm); border-left:3px solid var(--accent-blue);
+  transition:all 0.2s; cursor:pointer;
+}
+.paper-item:hover { background:var(--bg-hover); border-left-color:var(--accent-green); transform:translateX(2px); }
+.paper-title { font-size:0.96rem; font-weight:700; margin-bottom:6px; line-height:1.45; }
+.paper-meta { display:flex; gap:12px; margin-bottom:8px; flex-wrap:wrap; align-items:center; }
+.paper-year { font-size:0.78rem; color:var(--accent-orange); font-weight:700; background:rgba(245,158,11,0.1); padding:3px 8px; border-radius:6px; }
+.paper-authors { font-size:0.82rem; color:var(--text-secondary); }
+.paper-abstract { font-size:0.85rem; color:var(--text-secondary); margin-top:10px; line-height:1.6; display:none; padding-top:10px; border-top:1px solid var(--border-color); }
+.paper-item.expanded .paper-abstract { display:block; animation:fadeIn 0.25s ease; }
+.paper-keywords { display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; }
+.keyword-tag {
+  display:inline-block; padding:4px 10px;
+  background:rgba(59,130,246,0.12); color:var(--accent-blue);
+  border-radius:6px; font-size:0.74rem; font-weight:600;
+  border:1px solid rgba(59,130,246,0.15);
+}
+
+.paper-pagination { display:flex; justify-content:center; align-items:center; gap:6px; margin-top:14px; padding-top:10px; border-top:1px solid var(--border-color); }
+.pp-btn { padding:6px 12px; background:var(--bg-secondary); border:1px solid var(--border-color); border-radius:8px; color:var(--text-secondary); cursor:pointer; font-size:0.78rem; transition:all 0.2s; }
+.pp-btn:hover { background:var(--bg-hover); color:var(--text-primary); }
+.pp-btn.active { background:var(--accent-blue); color:white; border-color:var(--accent-blue); }
+.pp-btn.disabled { opacity:0.4; cursor:not-allowed; }
+.pp-info { font-size:0.8rem; color:var(--text-muted); }
+
+.pagination { display:flex; justify-content:center; align-items:center; gap:8px; margin-top:24px; padding:18px; }
+.page-btn {
+  padding:9px 18px; background:var(--bg-secondary); border:1px solid var(--border-color);
+  border-radius:var(--radius-sm); color:var(--text-secondary); cursor:pointer;
+  font-size:0.88rem; font-weight:600; transition:all 0.2s;
+}
+.page-btn:hover { background:var(--bg-card); color:var(--text-primary); }
+.page-btn.active { background:var(--accent-blue); color:white; border-color:var(--accent-blue); }
+.page-btn.disabled { opacity:0.4; cursor:not-allowed; }
+.page-info { font-size:0.88rem; color:var(--text-secondary); font-weight:600; }
+
+.chart-panel {
+  background:var(--bg-secondary); border:1px solid var(--border-color);
+  border-radius:var(--radius); padding:24px; position:sticky; top:24px;
+}
+.chart-panel h3 { font-size:1.05rem; font-weight:700; margin-bottom:16px; display:flex; align-items:center; gap:8px; color:var(--text-primary); }
+.chart-container-small { margin-bottom:24px; position:relative; height:220px; }
+
+.ranking-list { margin-top:12px; }
+.ranking-item { display:flex; align-items:center; gap:12px; padding:10px 14px; border-radius:var(--radius-sm); transition:background 0.2s; margin-bottom:5px; }
+.ranking-item:hover { background:var(--bg-card); }
+.ranking-rank {
+  width:26px; height:26px; display:flex; align-items:center; justify-content:center;
+  border-radius:8px; font-size:0.78rem; font-weight:800; color:white; background:var(--bg-hover);
+}
+.ranking-rank.top1 { background:linear-gradient(135deg, #ef4444, #f87171); }
+.ranking-rank.top2 { background:linear-gradient(135deg, #f59e0b, #fbbf24); }
+.ranking-rank.top3 { background:linear-gradient(135deg, #10b981, #34d399); }
+.ranking-name { flex:1; font-size:0.88rem; font-weight:600; }
+.ranking-count { font-size:0.88rem; font-weight:800; color:var(--accent-blue); }
+.ranking-bar { width:60px; height:6px; background:var(--bg-primary); border-radius:3px; overflow:hidden; flex-shrink:0; }
+.ranking-bar-fill { height:100%; background:var(--accent-blue); border-radius:3px; transition:width 0.3s; }
+
+.no-results { text-align:center; padding:50px; color:var(--text-secondary); }
+.no-results .icon { font-size:3.5rem; margin-bottom:14px; color:var(--text-muted); }
+
+.year-chart { margin-bottom:24px; }
+
+.keyword-cloud { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.keyword-cloud-item {
+  padding:6px 12px; background:var(--bg-card); border:1px solid var(--border-color);
+  border-radius:20px; font-size:0.8rem; color:var(--text-secondary); cursor:pointer;
+  transition:all 0.2s; font-weight:500;
+}
+.keyword-cloud-item:hover { background:var(--accent-blue); color:white; border-color:var(--accent-blue); }
+.keyword-cloud-item .count { font-size:0.7rem; opacity:0.8; margin-left:4px; }
+
+@keyframes fadeIn { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
+
+@media (max-width:768px) {
+  .container { padding:14px; }
+  .header h1 { font-size:1.7rem; }
+  .filter-bar { flex-direction:column; align-items:stretch; }
+  .filter-input { width:100%; }
+  .stats-bar { gap:14px; }
+  .main-layout { grid-template-columns:1fr; }
+}
+
+/* Venue name clickable */
+.venue-name .venue-link {
+  color: var(--text-primary);
+  text-decoration: none;
+  cursor: pointer;
+  border-bottom: 1px dashed var(--accent-blue);
+  transition: color 0.2s, border-color 0.2s;
+}
+.venue-name .venue-link:hover {
+  color: var(--accent-blue);
+  border-bottom-style: solid;
+}
+
+/* Deadline badge */
+.deadline-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-left: 8px;
+  flex-shrink: 0;
+}
+.deadline-active {
+  background: rgba(239, 68, 68, 0.12);
+  color: var(--accent-red);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  animation: pulse 2s infinite;
+}
+.deadline-passed {
+  background: rgba(100, 116, 139, 0.12);
+  color: var(--text-muted);
+  border: 1px solid rgba(100, 116, 139, 0.25);
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(239,68,68,0.2); }
+  70% { box-shadow: 0 0 0 6px rgba(239,68,68,0); }
+  100% { box-shadow: 0 0 0 0 rgba(239,68,68,0); }
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6); backdrop-filter: blur(6px);
+  display: flex; align-items: center; justify-content: center; z-index: 1000;
+  opacity: 0; pointer-events: none; transition: opacity 0.3s;
+}
+.modal-overlay.active { opacity: 1; pointer-events: auto; }
+.modal-box {
+  background: var(--bg-secondary); border: 1px solid var(--border-color);
+  border-radius: var(--radius); width: 90%; max-width: 720px; max-height: 85vh;
+  overflow-y: auto; box-shadow: var(--shadow); transform: translateY(20px);
+  transition: transform 0.3s;
+}
+.modal-overlay.active .modal-box { transform: translateY(0); }
+.modal-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 20px 24px; border-bottom: 1px solid var(--border-color);
+}
+.modal-header h2 { font-size: 1.2rem; font-weight: 700; }
+.modal-close {
+  width: 34px; height: 34px; border-radius: 8px; background: var(--bg-card);
+  border: 1px solid var(--border-color); color: var(--text-secondary);
+  cursor: pointer; font-size: 1.2rem; display: flex; align-items: center; justify-content: center;
+  transition: all 0.2s;
+}
+.modal-close:hover { background: var(--accent-red); color: white; border-color: var(--accent-red); }
+.modal-body { padding: 24px; }
+.modal-chart-container { height: 280px; margin-bottom: 20px; }
+
+/* Calendar Widget */
+.calendar-widget {
+  position: fixed; top: 20px; right: 20px; z-index: 900;
+  background: var(--bg-secondary); border: 1px solid var(--border-color);
+  border-radius: var(--radius); padding: 18px; width: 280px;
+  box-shadow: var(--shadow); transition: all 0.3s;
+}
+.calendar-widget:hover {
+  border-color: var(--accent-blue);
+  box-shadow: 0 15px 35px -5px rgba(0,0,0,0.5);
+}
+.calendar-header {
+  display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;
+}
+.calendar-header h4 { font-size: 0.95rem; font-weight: 700; }
+.calendar-date {
+  font-size: 0.8rem; color: var(--text-muted); font-weight: 600;
+}
+
+.countdown-ring {
+  display: flex; align-items: center; justify-content: center;
+  width: 100px; height: 100px; margin: 0 auto 14px;
+  position: relative;
+}
+.countdown-ring svg { transform: rotate(-90deg); }
+.countdown-ring-bg { fill: none; stroke: var(--bg-card); stroke-width: 6; }
+.countdown-ring-progress {
+  fill: none; stroke: var(--accent-red); stroke-width: 6; stroke-linecap: round;
+  transition: stroke-dashoffset 1s linear;
+}
+.countdown-text {
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.countdown-days { font-size: 1.6rem; font-weight: 800; color: var(--accent-red); line-height: 1; }
+.countdown-label { font-size: 0.7rem; color: var(--text-muted); margin-top: 4px; font-weight: 600; }
+
+.calendar-conf-name {
+  text-align: center; font-size: 0.9rem; font-weight: 700; margin-bottom: 4px;
+  color: var(--text-primary);
+}
+.calendar-conf-date {
+  text-align: center; font-size: 0.78rem; color: var(--text-secondary); margin-bottom: 12px;
+}
+.calendar-nav {
+  display: flex; justify-content: center; gap: 8px;
+}
+.calendar-nav-btn {
+  padding: 6px 12px; background: var(--bg-card); border: 1px solid var(--border-color);
+  border-radius: 8px; color: var(--text-secondary); cursor: pointer; font-size: 0.78rem;
+  transition: all 0.2s; font-weight: 600;
+}
+.calendar-nav-btn:hover { background: var(--bg-hover); color: var(--text-primary); }
+.calendar-nav-btn.active { background: var(--accent-blue); color: white; border-color: var(--accent-blue); }
+
+@media (max-width:768px) {
+  .calendar-widget { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1><span class="fl-icon">FL</span> · <span class="ccf-icon">CCF</span> 联邦学习期刊会议导航</h1>
+    <p>基于CCF第七版推荐国际学术会议和期刊目录，收录2024-2026年与联邦学习(Federated Learning)相关的高质量期刊与会议论文</p>
+    <div class="stats-bar">
+      <div class="stat-item"><span class="stat-num" id="statVenues">0</span> 期刊/会议</div>
+      <div class="stat-item"><span class="stat-num" id="statPapers">0</span> 相关论文</div>
+      <div class="stat-item stat-a"><span class="stat-num" id="statA">0</span> A类</div>
+      <div class="stat-item stat-b"><span class="stat-num" id="statB">0</span> B类</div>
+      <div class="stat-item stat-c"><span class="stat-num" id="statC">0</span> C类</div>
+    </div>
+  </div>
+
+  <div class="control-panel">
+    <div class="nav-tabs" id="navTabs">
+      <div class="nav-tab active" data-tab="all">全部</div>
+      <div class="nav-tab" data-tab="journal">期刊</div>
+      <div class="nav-tab" data-tab="conference">会议</div>
+      <div class="nav-tab" data-tab="rank-a">A类</div>
+      <div class="nav-tab" data-tab="rank-b">B类</div>
+      <div class="nav-tab" data-tab="rank-c">C类</div>
+    </div>
+    <div class="nav-tabs" id="yearTabs">
+      <div class="nav-tab active" data-year="all">全部年份</div>
+      <div class="nav-tab" data-year="2024">2024</div>
+      <div class="nav-tab" data-year="2025">2025</div>
+      <div class="nav-tab" data-year="2026">2026</div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-group">
+      <label>领域:</label>
+      <select class="filter-select" id="domainFilter">
+        <option value="all">全部领域</option>
+        <option value="人工智能">人工智能</option>
+        <option value="网络与信息安全">网络与信息安全</option>
+        <option value="计算机网络">计算机网络</option>
+        <option value="数据挖掘">数据挖掘</option>
+        <option value="体系结构">体系结构</option>
+        <option value="软件工程">软件工程</option>
+        <option value="交叉综合">交叉/综合/新兴</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label>搜索:</label>
+      <input class="filter-input" id="searchInput" placeholder="搜索期刊、会议、论文标题或关键词..." />
+    </div>
+    <div class="filter-group">
+      <label>排序:</label>
+      <select class="filter-select" id="sortSelect">
+        <option value="count-desc">论文数量 ↓</option>
+        <option value="count-asc">论文数量 ↑</option>
+        <option value="rank">CCF等级 (A→C)</option>
+        <option value="name">名称排序</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="main-layout">
+    <div>
+      <div class="venue-list" id="venueList"></div>
+      <div class="pagination" id="pagination"></div>
+    </div>
+    <div class="chart-panel">
+      <h3>🥇 TOP 10 排行榜</h3>
+      <div class="ranking-list" id="rankingList"></div>
+
+      <h3>📈 年份趋势</h3>
+      <div class="chart-container-small year-chart"><canvas id="yearChart"></canvas></div>
+
+      <h3>📊 类别分布</h3>
+      <div class="chart-container-small"><canvas id="pieChart"></canvas></div>
+
+      <h3>📋 期刊 vs 会议</h3>
+      <div class="chart-container-small"><canvas id="typeChart"></canvas></div>
+
+      <h3>🏷️ 热门关键词</h3>
+      <div class="keyword-cloud" id="keywordCloud"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Venue Trend Modal -->
+<div class="modal-overlay" id="trendModal" onclick="closeTrendModal(event)">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <h2 id="modalTitle">发表趋势</h2>
+      <button class="modal-close" onclick="closeTrendModal()">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-chart-container"><canvas id="trendChart"></canvas></div>
+      <div id="modalDeadlineInfo" style="text-align:center; font-size:0.9rem; color:var(--text-secondary); margin-top:10px;"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Calendar Widget -->
+<div class="calendar-widget" id="calendarWidget">
+  <div class="calendar-header">
+    <h4>截稿倒计时</h4>
+    <span class="calendar-date" id="calendarDate"></span>
+  </div>
+  <div class="countdown-ring">
+    <svg width="100" height="100" viewBox="0 0 100 100">
+      <circle class="countdown-ring-bg" cx="50" cy="50" r="42"/>
+      <circle class="countdown-ring-progress" id="countdownRing" cx="50" cy="50" r="42" stroke-dasharray="264" stroke-dashoffset="0"/>
+    </svg>
+    <div class="countdown-text">
+      <div class="countdown-days" id="countdownDays">--</div>
+      <div class="countdown-label">天</div>
+    </div>
+  </div>
+  <div class="calendar-conf-name" id="calendarConfName">选择会议</div>
+  <div class="calendar-conf-date" id="calendarConfDate"></div>
+  <div class="calendar-nav" id="calendarNav"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
